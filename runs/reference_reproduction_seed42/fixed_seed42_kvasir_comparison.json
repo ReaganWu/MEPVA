@@ -1,0 +1,29 @@
+{
+  "reference": {
+    "clean_dice": 0.9071185878536561,
+    "clean_jaccard": 0.8319640396260348,
+    "clean_recall": 0.8928432155829823,
+    "blur_dice": 0.8335333742288189,
+    "blur_jaccard": 0.7158491762776076,
+    "blur_recall": 0.8231699087094373,
+    "weighted_score": 0.8703259810412375
+  },
+  "reproduction_best": {
+    "clean_dice": 0.9081548845040863,
+    "clean_jaccard": 0.8335252517132046,
+    "clean_recall": 0.9000208882169615,
+    "blur_dice": 0.8293169176473367,
+    "blur_jaccard": 0.7115433329868925,
+    "blur_recall": 0.8333779173797349,
+    "weighted_score": 0.8687359010757115
+  },
+  "reproduction_latest": {
+    "clean_dice": 0.9077051093037704,
+    "clean_jaccard": 0.8328870729946055,
+    "clean_recall": 0.9003037182940402,
+    "blur_dice": 0.8285191836487841,
+    "blur_jaccard": 0.7100908911726377,
+    "blur_recall": 0.831482450573498,
+    "weighted_score": 0.8681121464762772
+  }
+}

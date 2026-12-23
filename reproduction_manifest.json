@@ -1,0 +1,33 @@
+{
+  "release": "MEPVA-A9-reference",
+  "internal_run": "dyni2v_scratch_a9_mask_tracking_8frames_e200_seed42",
+  "reference_weight": "weights/reference_weight.pt",
+  "reference_weight_sha256": "8dfb3eb430609ff2a68e6ff44f44889aee91399dab9e42e885abb2645c63acc7",
+  "seed": 42,
+  "input_size": 224,
+  "train_split": "Kvasir-SEG train_test_split(test_size=0.2, random_state=42): 800/200",
+  "model": "segmentation_models_pytorch.Segformer(mit_b0, ImageNet encoder, sigmoid, upsampling=4)",
+  "parameter_count": 3714401,
+  "source_batch_size": 4,
+  "episode_batch": 4,
+  "frames_per_episode": 8,
+  "tracking_mode": "polypgen_calibrated",
+  "ablation_mode": "mask_tracking",
+  "augmentation": "Each of four source images independently generates one calibrated 8-frame DynI2V episode; no four-image pre-fusion.",
+  "loss": "global Dice over all 32 frames + 0.35 * adjacent known-dxdy warped-mask Dice",
+  "optimizer": "AdamW(lr=1e-4, weight_decay=5e-7)",
+  "schedule": "20 epoch linear warmup then cosine to 5e-7; 200 epochs",
+  "batches_per_epoch": 50,
+  "checkpoint_selection": "mean(Kvasir clean Dice, Kvasir synthetic-blur Dice), threshold=0.3",
+  "reference_best_epoch": 143,
+  "reference_kvasir_clean_dice": 0.9069908169518756,
+  "reference_kvasir_blur_dice": 0.8332328904061999,
+  "verified_evaluation": {
+    "etis_official_legacy_bs16_thr03": {"frames": 196, "dice": 0.7181574527573675, "iou": 0.6039648580078322, "recall": 0.7920500859618187},
+    "etis_frame_macro_thr03": {"dice": 0.6482559227837766, "iou": 0.5615251324363961, "recall": 0.7187782965694369},
+    "etis_repo_batch_macro_bs32_thr03": {"dice": 0.7419031556732543, "iou": 0.6027715408527676, "recall": 0.8054206616990268},
+    "etis_dataset_global_thr03": {"dice": 0.8052064891278995, "iou": 0.6739294127405343, "recall": 0.8761773891881686},
+    "polypgen_all_thr03": {"frames": 2225, "sequences": 23, "dice": 0.5663194585435193, "iou": 0.4610498110518425, "recall": 0.8017371446825564}
+  },
+  "metric_warning": "Dice differs by aggregation. Frame-macro weights each image equally and is lowered by difficult/small-polyp frames. Batch-macro flattens pixels inside each batch and weights large masks more; its result also changes with batch size and the short final batch. Dataset-global weights every foreground/background pixel globally and is highest here. Always report threshold, aggregation and batch size."
+}

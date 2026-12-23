@@ -1,0 +1,73 @@
+{
+  "model_name": "Segformer-B0",
+  "weight": "weights/reference_weight.pt",
+  "device": "cuda:1",
+  "seed": 42,
+  "threshold": 0.3,
+  "polypgen_threshold": 0.3,
+  "datasets": {
+    "KVASIR-v2": {
+      "clean_dice": 0.9071184920608921,
+      "blur_dice": 0.8335333237897314,
+      "clean_jaccard": 0.8319638646565951,
+      "blur_jaccard": 0.7158491107133719,
+      "clean_recall": 0.8928431134957534,
+      "blur_recall": 0.823169850386106
+    },
+    "ClinicDB-v2": {
+      "clean_dice": 0.8582879599274029,
+      "blur_dice": 0.715804534890614,
+      "clean_jaccard": 0.7564218640327454,
+      "blur_jaccard": 0.5629588328301907,
+      "clean_recall": 0.8593780174851418,
+      "blur_recall": 0.7503618001937866
+    },
+    "ColonDB-v2": {
+      "clean_dice": 0.7754548949718462,
+      "blur_dice": 0.6629066363442147,
+      "clean_jaccard": 0.6418474912643433,
+      "blur_jaccard": 0.4973854959011078,
+      "clean_recall": 0.7122820854187012,
+      "blur_recall": 0.6262085676193238
+    },
+    "PolypGen": {
+      "dice": 0.5889806622096339,
+      "iou": 0.5279344160002298,
+      "recall": 0.7954883122605173,
+      "num_batches": 273,
+      "per_sequence": {
+        "seq18": {
+          "dice": 0.642787627541101,
+          "iou": 0.5252252027155861,
+          "recall": 0.6886506139759033
+        },
+        "seq19": {
+          "dice": 0.7962242465702092,
+          "iou": 0.7569697686870184,
+          "recall": 0.8113600396152053
+        },
+        "seq20": {
+          "dice": 0.2368462968736889,
+          "iou": 0.20657930203014985,
+          "recall": 0.6256857056958745
+        },
+        "seq21": {
+          "dice": 0.41556966377783616,
+          "iou": 0.3751403402004923,
+          "recall": 0.9145412641976561
+        },
+        "seq22": {
+          "dice": 0.872165952852572,
+          "iou": 0.8021003911676614,
+          "recall": 0.9695041490637738
+        }
+      }
+    }
+  },
+  "loader_kind": "current",
+  "summary": {
+    "cross_avg6_kvasir_clinic_colon_clean_blur": 0.79218430699745,
+    "cross_avg4_ood_clinic_colon_clean_blur": 0.7531135065335195,
+    "overall_avg7_with_polypgen": 0.7631552148849049
+  }
+}

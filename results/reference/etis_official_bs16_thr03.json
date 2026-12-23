@@ -1,0 +1,15 @@
+{
+  "dataset": "ETIS-LaribPolypDB",
+  "model_name": "Segformer-B0",
+  "weight": "weights/reference_weight.pt",
+  "root_dir": "datasets/ETIS-LaribPolypDB",
+  "threshold": 0.3,
+  "frames": 196,
+  "sequences": 1,
+  "sequence_name": "etis_seq1",
+  "frame_id_min": 1,
+  "frame_id_max": 196,
+  "dice": 0.7181574527573675,
+  "iou": 0.6039648580078322,
+  "recall": 0.7920500859618187
+}

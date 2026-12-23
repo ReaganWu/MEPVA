@@ -1,0 +1,87 @@
+{
+  "training_complete": true,
+  "epochs": 200,
+  "selected_best_epoch": 168,
+  "training_peak_weighted": 0.8803359257918245,
+  "fixed_seed_kvasir": {
+    "reference": {
+      "clean_dice": 0.9071185878536561,
+      "clean_jaccard": 0.8319640396260348,
+      "clean_recall": 0.8928432155829823,
+      "blur_dice": 0.8335333742288189,
+      "blur_jaccard": 0.7158491762776076,
+      "blur_recall": 0.8231699087094373,
+      "weighted_score": 0.8703259810412375
+    },
+    "reproduction_best": {
+      "clean_dice": 0.9081548845040863,
+      "clean_jaccard": 0.8335252517132046,
+      "clean_recall": 0.9000208882169615,
+      "blur_dice": 0.8293169176473367,
+      "blur_jaccard": 0.7115433329868925,
+      "blur_recall": 0.8333779173797349,
+      "weighted_score": 0.8687359010757115
+    },
+    "reproduction_latest": {
+      "clean_dice": 0.9077051093037704,
+      "clean_jaccard": 0.8328870729946055,
+      "clean_recall": 0.9003037182940402,
+      "blur_dice": 0.8285191836487841,
+      "blur_jaccard": 0.7100908911726377,
+      "blur_recall": 0.831482450573498,
+      "weighted_score": 0.8681121464762772
+    }
+  },
+  "etis": {
+    "reference": {
+      "dataset": "ETIS-LaribPolypDB",
+      "model_name": "Segformer-B0",
+      "weight": "weights/reference_weight.pt",
+      "root_dir": "datasets/ETIS-LaribPolypDB",
+      "threshold": 0.3,
+      "frames": 196,
+      "sequences": 1,
+      "sequence_name": "etis_seq1",
+      "frame_id_min": 1,
+      "frame_id_max": 196,
+      "dice": 0.7181574527573675,
+      "iou": 0.6039648580078322,
+      "recall": 0.7920500859618187
+    },
+    "reproduction_best": {
+      "dataset": "ETIS-LaribPolypDB",
+      "model_name": "Segformer-B0",
+      "weight": "runs/reference_reproduction_seed42/best.pt",
+      "root_dir": "datasets/ETIS-LaribPolypDB",
+      "threshold": 0.3,
+      "frames": 196,
+      "sequences": 1,
+      "sequence_name": "etis_seq1",
+      "frame_id_min": 1,
+      "frame_id_max": 196,
+      "dice": 0.682854258595072,
+      "iou": 0.5624046875880315,
+      "recall": 0.8188944734059848
+    },
+    "reproduction_latest": {
+      "dataset": "ETIS-LaribPolypDB",
+      "model_name": "Segformer-B0",
+      "weight": "runs/reference_reproduction_seed42/latest.pt",
+      "root_dir": "datasets/ETIS-LaribPolypDB",
+      "threshold": 0.3,
+      "frames": 196,
+      "sequences": 1,
+      "sequence_name": "etis_seq1",
+      "frame_id_min": 1,
+      "frame_id_max": 196,
+      "dice": 0.6834534537360442,
+      "iou": 0.5621808010798234,
+      "recall": 0.8208288137729352
+    }
+  },
+  "deltas": {
+    "best_vs_reference_fixed_kvasir_weighted": -0.001590079965525959,
+    "best_vs_reference_etis_dice": -0.03530319416229555,
+    "latest_vs_reference_etis_dice": -0.03470399902132337
+  }
+}

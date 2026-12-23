@@ -1,0 +1,17 @@
+{
+  "epoch": 168,
+  "train_loss": 0.1580028660595417,
+  "train_seg_loss": 0.1005876886844635,
+  "train_track_loss": 0.16404336974024772,
+  "train_batches": 50,
+  "train_valid_frames": 1600,
+  "train_valid_pairs": 1400,
+  "lr": 8.05960721621781e-06,
+  "clean_dice": 0.9081548845040863,
+  "clean_jaccard": 0.8335252517132046,
+  "clean_recall": 0.9000208882169615,
+  "blur_dice": 0.8525169670795627,
+  "blur_jaccard": 0.744237631431256,
+  "blur_recall": 0.8503233033309814,
+  "weighted_score": 0.8803359257918245
+}

@@ -1,0 +1,11 @@
+torch==2.3.1
+torchvision==0.18.1
+numpy==1.26.4
+opencv-python==4.10.0.84
+Pillow==10.4.0
+albumentations==1.4.18
+scikit-learn==1.5.1
+scikit-image==0.24.0
+segmentation-models-pytorch==0.5.0
+timm==0.9.16
+pytest>=8,<9

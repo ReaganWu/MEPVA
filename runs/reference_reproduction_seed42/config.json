@@ -1,0 +1,22 @@
+{
+  "data_root": "datasets/Kvasir-SEG",
+  "device": "cuda:0",
+  "output": "runs/reference_reproduction_seed42",
+  "epochs": 200,
+  "num_workers": 4,
+  "max_train_batches": 50,
+  "seed": 42,
+  "resume": "",
+  "model": "SMP SegFormer-B0 / mit_b0 ImageNet encoder / sigmoid",
+  "image_size": 224,
+  "source_batch_size": 4,
+  "episodes_per_batch": 4,
+  "frames": 8,
+  "total_frame_budget": 32,
+  "tracking_mode": "polypgen_calibrated",
+  "ablation_mode": "mask_tracking",
+  "lambda_track": 0.35,
+  "optimizer": "AdamW(lr=1e-4, weight_decay=5e-7)",
+  "scheduler": "20-epoch linear warmup + cosine to 5e-7",
+  "threshold": 0.3
+}
