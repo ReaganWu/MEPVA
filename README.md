@@ -6,7 +6,9 @@
 
 Zhuoyu Wu, Wenhui Ou, Qinchen Wu, Mingze Sun, Pei-Sze Tan, Wenqi Fang, Raphaël C.-W. Phan
 
-**BMVC 2026** · [Paper (PDF)](https://www.bmva-archive.org.uk/bmvc/2026/assets/papers/01413.pdf) · [Paper page](https://bmvc2026.bmva.org/proceedings/papers/paper_01413/) · [Quick start](#quick-start) · [Results](#results) · [Citation](#citation)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.39286-b31b1b.svg)](https://arxiv.org/abs/2612.39286)
+
+**BMVC 2026** · [arXiv](https://arxiv.org/abs/2612.39286) · [Paper (PDF)](https://www.bmva-archive.org.uk/bmvc/2026/assets/papers/01413.pdf) · [Paper page](https://bmvc2026.bmva.org/proceedings/papers/paper_01413/) · [Quick start](#quick-start) · [Results](#results) · [Citation](#citation)
 
 <img src="assets/episode.gif" width="900" alt="One static polyp image and mask become an eight-frame pseudo-video, with the camera trajectory and frame quality drawn alongside">
 
@@ -231,7 +233,10 @@ The two animations use a Kvasir-SEG training image that also appears in Figure 3
   booktitle = {British Machine Vision Conference (BMVC)},
   year      = {2026},
   doi       = {10.5244/C.40.334},
-  url       = {https://www.bmva-archive.org.uk/bmvc/2026/assets/papers/01413.pdf}
+  url       = {https://www.bmva-archive.org.uk/bmvc/2026/assets/papers/01413.pdf},
+  eprint    = {2612.39286},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV}
 }
 ```
 
